@@ -1,3 +1,7 @@
+## 0.0.14
+
+- Upgrades `flutter_web_auth_2` to `^6.0.0`
+
 ## 0.0.13
 
 - Upgrades `flutter_secure_storage` to `^11.0.0`
